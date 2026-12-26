@@ -1,4 +1,4 @@
 # git-demo
 This is my first Git Repository.
 <br>
-Author - Tapasya Dev
+Author - Tapasya git
